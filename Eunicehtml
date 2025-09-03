@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my favorite</title>
+</head>
+<body>
+    <h1>travelling </h1>
+    <p>travel offers opportunities to immerse oneself in different ways of life,traditions and customs.</p>
+    <h2>india</h2>
+    <p>India has been a federal republic since 1950, governed through a democratic parliamentary system. It is a pluralistic, multilingual and multi-ethnic society.</p>
+    <br>
+    <br>
+    <p>india is famous for its rich cultural heritage, historical monuments like the Taj Mahal, diverse cuisine, vibrant festivals, and spiritual destinations. </p>
+    <ul>
+        <li>The Historical Gem</li>
+        <li>Land of Peace & Spirituality</li>
+        <li>masala dosa</li>
+        <li>misal</li>
+        <li>tikka</li>
+    </ul>
+    <ol> 
+        <li>chozi la kheri</li>
+        <li>a dolls house</li>
+        <li>tumbo lisilo shiba</li>  
+        <li>europe</li>
+        <li>japan</li>
+     </ol>
+     <p> iconic gemstone from India is the Taj Mahal diamond, which is said to have been part of the original design for the iconic monument. The diamond is believed to bring love and happiness to its owner and is often used in jewelry to symbolize eternal love and commitment.</p>
+     <br>
+     <br>
+     <img src="Famous-tourist-places-in-India-state-compressed.jpg">
+     <img src="images.jpg">
+     <br>
+     <a href="https://www.google.com/search?sca_esv=350ce77c903cf1b3&udm=2&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZ1Y6MJ25_tmWITc7uy4KIemkjk18Cn72Gp24fGkjjh6wQFVCbKXb4P6swJy4x5wjm0BnVWnKYUyGlet5AYIYaE7a73Ra_rNGKAkAS7mfJZQb8yZkAQVOdAM1QEx2cT6KItrZQrQzWqVFg7dlA5y1a2ox8FnoSUa10mS1UeebIgGfqj78UIF2kr2HFMkjd_ukDiga0IA&q=travelling+places+in+india&sa=X&ved=2ahUKEwifhJCk3uaOAxXBlP0HHcgeOBkQtKgLegQIEhAB&biw=929&bih=917&dpr=1#imgrc=vhPiyOuOqHAeJM&imgdii=OuE89pqAyexUeM">travel places in india link</a>
+</body>
+</html>
